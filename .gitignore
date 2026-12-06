@@ -1,0 +1,5 @@
+# власні PCAP не публікуються
+pcap/
+out/
+.venv/
+__pycache__/
