@@ -1,0 +1,10 @@
+$ out/monitoring.csv — рядки зі зміною стану (час локальний, UTC+2)
+timestamp,services,http_status,http_time_ms
+2026-12-08T12:54:47,app=running;db=running;proxy=running,200,8.0
+2026-12-08T12:55:16,app=running;db=running;proxy=exited,ConnectionError,
+2026-12-08T12:55:59,app=running;db=running;proxy=running,200,6.6
+2026-12-08T12:56:27,app=exited;db=running;proxy=running,ReadTimeout,
+2026-12-08T12:56:34,app=exited;db=running;proxy=running,502,7.8
+2026-12-08T12:57:09,app=running;db=running;proxy=running,200,12.1
+2026-12-08T12:57:36,app=running;db=exited;proxy=running,503,9.7
+2026-12-08T12:58:18,app=running;db=running;proxy=running,200,4.6

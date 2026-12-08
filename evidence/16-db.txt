@@ -1,0 +1,24 @@
+$ tshark -r lr6_frontend.pcap -Y '<вікно> && http.response.code == 503'; tshark -r lr6_backend.pcap -Y '<вікно> && tcp.port == 6379'
+відповіді 503 під час збою (frontend): 52
+ 1663 | 10:57:36.909 | 172.28.1.2:8000 → 172.28.1.3:44604 | HTTP/JSON | HTTP/1.0 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1668 | 10:57:36.909 | 172.28.1.3:80 → 192.168.65.1:41277 | HTTP/JSON | HTTP/1.1 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1685 | 10:57:38.561 | 172.28.1.2:8000 → 172.28.1.3:58572 | HTTP/JSON | HTTP/1.0 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1690 | 10:57:38.561 | 172.28.1.3:80 → 192.168.65.1:52981 | HTTP/JSON | HTTP/1.1 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1707 | 10:57:39.017 | 172.28.1.2:8000 → 172.28.1.3:58584 | HTTP/JSON | HTTP/1.0 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1712 | 10:57:39.017 | 172.28.1.3:80 → 192.168.65.1:58689 | HTTP/JSON | HTTP/1.1 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1729 | 10:57:41.049 | 172.28.1.2:8000 → 172.28.1.3:58594 | HTTP/JSON | HTTP/1.0 503 SERVICE UNAVAILABLE , JSON (application/json)
+ 1734 | 10:57:41.049 | 172.28.1.3:80 → 172.28.1.4:50010 | HTTP/JSON | HTTP/1.1 503 SERVICE UNAVAILABLE , JSON (application/json)
+... (усього 52 кадрів)
+кадрів з портом 6379 під час збою (backend): 11
+  306 | 10:57:35.430 | 172.28.2.2:6379 → 172.28.2.3:56560 | TCP | 6379 → 56560 [FIN, ACK] Seq=174 Ack=912 Win=65152 Len=0 TSval=20698425
+  307 | 10:57:35.470 | 172.28.2.3:56560 → 172.28.2.2:6379 | TCP | 56560 → 6379 [ACK] Seq=912 Ack=175 Win=64256 Len=0 TSval=2979341764 TS
+  308 | 10:57:36.353 | 172.28.2.3:56560 → 172.28.2.2:6379 | TCP | 56560 → 6379 [FIN, ACK] Seq=912 Ack=175 Win=64256 Len=0 TSval=29793426
+  309 | 10:57:36.560 | 172.28.2.3:56560 → 172.28.2.2:6379 | TCP | [TCP Retransmission] 56560 → 6379 [FIN, ACK] Seq=912 Ack=175 Win=64256
+  310 | 10:57:36.770 | 172.28.2.3:56560 → 172.28.2.2:6379 | TCP | [TCP Retransmission] 56560 → 6379 [FIN, ACK] Seq=912 Ack=175 Win=64256
+  311 | 10:57:37.180 | 172.28.2.3:56560 → 172.28.2.2:6379 | TCP | [TCP Retransmission] 56560 → 6379 [FIN, ACK] Seq=912 Ack=175 Win=64256
+... (усього 11 кадрів)
+перші команди Redis після запуску БД (backend):
+  328 | 10:58:18.830 | 172.28.2.3:57640 → 172.28.2.2:6379 | RESP | Request: CLIENT SETINFO LIB-NAME redis-py
+  330 | 10:58:18.831 | 172.28.2.2:6379 → 172.28.2.3:57640 | RESP | Response: OK
+  332 | 10:58:18.831 | 172.28.2.3:57640 → 172.28.2.2:6379 | RESP | Request: CLIENT SETINFO LIB-VER 5.2.1
+  333 | 10:58:18.831 | 172.28.2.2:6379 → 172.28.2.3:57640 | RESP | Response: OK

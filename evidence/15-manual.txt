@@ -1,0 +1,34 @@
+$ tshark -r lr6_frontend.pcap -Y 'http.response && ip.dst == 192.168.65.1' біля 10:56:49.097 і 10:57:10.299
+запит під час зупинки застосунку (10:56:49.097): кадр 1063
+ 1063 | 10:56:49.112 | 172.28.1.3:80 → 192.168.65.1:16138 | HTTP | HTTP/1.1 502 Bad Gateway  (text/html)
+запит після запуску (10:57:10.299): кадр 1245
+ 1245 | 10:57:10.307 | 172.28.1.3:80 → 192.168.65.1:26975 | HTTP/JSON | HTTP/1.1 200 OK , JSON (application/json)
+--- деталі HTTP обох кадрів:
+        Response Phrase: Bad Gateway
+    Server: nginx/1.27.5\r\n
+    Date: Tue, 08 Dec 2026 10:56:49 GMT\r\n
+    Content-Type: text/html\r\n
+    Content-Length: 157\r\n
+        [Content length: 157]
+    Connection: keep-alive\r\n
+    \r\n
+    [Request in frame: 1061]
+    [Time since request: 7.482000 milliseconds]
+    [Request URI: /]
+    [Full request URI: http://127.0.0.1:8080/]
+    File Data: 157 bytes
+Line-based text data: text/html (7 lines)
+        Response Phrase: OK
+    Server: nginx/1.27.5\r\n
+    Date: Tue, 08 Dec 2026 10:57:10 GMT\r\n
+    Content-Type: application/json\r\n
+    Content-Length: 39\r\n
+        [Content length: 39]
+    Connection: keep-alive\r\n
+    \r\n
+    [Request in frame: 1233]
+    [Time since request: 3.283000 milliseconds]
+    [Request URI: /]
+    [Full request URI: http://127.0.0.1:8080/]
+    File Data: 39 bytes
+JavaScript Object Notation: application/json

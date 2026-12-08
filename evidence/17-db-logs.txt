@@ -1,0 +1,13 @@
+$ docker logs db (зупинка і запуск Redis)
+2026-12-08T10:58:18.735693875Z 1:C 08 Dec 2026 10:58:18.735 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+2026-12-08T10:58:18.735737334Z 1:C 08 Dec 2026 10:58:18.735 * Redis version=7.4.11, bits=64, commit=00000000, modified=0, pid=1, just started
+2026-12-08T10:58:18.735740417Z 1:C 08 Dec 2026 10:58:18.735 # Warning: no config file specified, using the default config. In order to specify a config file use redis-server /path/to/redis.conf
+2026-12-08T10:58:18.735878250Z 1:M 08 Dec 2026 10:58:18.735 * monotonic clock: POSIX clock_gettime
+2026-12-08T10:58:18.737277584Z 1:M 08 Dec 2026 10:58:18.737 * Running mode=standalone, port=6379.
+2026-12-08T10:58:18.737939417Z 1:M 08 Dec 2026 10:58:18.737 * Server initialized
+2026-12-08T10:58:18.738300500Z 1:M 08 Dec 2026 10:58:18.738 * Loading RDB produced by version 7.4.11
+2026-12-08T10:58:18.738305542Z 1:M 08 Dec 2026 10:58:18.738 * RDB age 43 seconds
+2026-12-08T10:58:18.738307084Z 1:M 08 Dec 2026 10:58:18.738 * RDB memory usage when created 1.05 Mb
+2026-12-08T10:58:18.738308334Z 1:M 08 Dec 2026 10:58:18.738 * Done loading RDB, keys loaded: 1, keys expired: 0.
+2026-12-08T10:58:18.738309500Z 1:M 08 Dec 2026 10:58:18.738 * DB loaded from disk: 0.000 seconds
+2026-12-08T10:58:18.738775500Z 1:M 08 Dec 2026 10:58:18.738 * Ready to accept connections tcp

@@ -1,0 +1,6 @@
+$ docker inspect (адреси учасників маршруту)
+proxy: {'lab1-frontend': '172.28.1.3'}
+app: {'lab1-backend': '172.28.2.3', 'lab1-frontend': '172.28.1.2'}
+db: {'lab1-backend': '172.28.2.2'}
+zabbix-server (lab1-frontend): 172.28.1.4
+клієнт curl/netmon (шлюз Docker Desktop): 192.168.65.1

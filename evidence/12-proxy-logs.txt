@@ -1,0 +1,4 @@
+$ стан контейнера за Docker SDK; помилка вебсценарію Zabbix (web.test.error); помилка HTTP-перевірки
+Docker SDK 10:55:19.157: proxy status=exited exit_code=0
+Zabbix web.test.error: 10:55:21 Could not resolve host: proxy; 10:55:31 Could not resolve host: proxy; 10:55:41 Could not resolve host: proxy; 10:55:51 Could not resolve host: proxy
+HTTP-перевірка: 10:55:19.157 ConnectionError: [Errno 61] Connection refused"))

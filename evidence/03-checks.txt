@@ -1,0 +1,5 @@
+$ налаштування перевірок маршруту GET / через проксі
+URL скрипта ЛР2 і HTTP-перевірок: http://127.0.0.1:8080/
+скрипт ЛР2: python ../LR2/netmon.py monitor --interval 2 --proxy-url http://127.0.0.1:8080/ --monitoring out/monitoring.csv
+вебсценарій Zabbix: lab1-app, інтервал 10s, спроб 1, крок proxy: http://proxy:80/, коди 200, обов'язковий рядок «hits»
+захоплення: tcpdump на мостах br-6c804b009f73 (lab1-frontend) і br-d10cf1b5af46 (lab1-backend) у мережевому просторі хоста Docker (nsenter -t 1 -n)

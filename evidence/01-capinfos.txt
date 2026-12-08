@@ -1,0 +1,12 @@
+$ capinfos -c -u -a -e lr6_frontend.pcap lr6_backend.pcap
+File name:           /cap/lr6_frontend.pcap
+Number of packets:   2691
+Capture duration:    236.699202 seconds
+Earliest packet time: 2026-12-08 10:54:47.184138
+Latest packet time:   2026-12-08 10:58:43.883340
+
+File name:           /cap/lr6_backend.pcap
+Number of packets:   415
+Capture duration:    236.693147 seconds
+Earliest packet time: 2026-12-08 10:54:47.188566
+Latest packet time:   2026-12-08 10:58:43.881713

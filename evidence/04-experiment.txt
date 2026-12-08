@@ -1,0 +1,28 @@
+$ python experiment.py (журнал дослідів з out/events.json)
+час (UTC) | дія / перевірка | результат
+10:54:50.807 | HTTP штатно | 200 hits=300
+10:54:50.823 | HTTP штатно | 200 hits=301
+10:54:50.782 | SDK proxy | running/-
+10:54:50.795 | SDK app | running/healthy
+10:54:50.807 | SDK db | running/healthy
+10:55:15.858 | зупинка proxy | —
+10:55:19.157 | SDK proxy | exited (exit 0)
+10:55:19.157 | HTTP під час збою | ConnectionError: [Errno 61] Connection refused"))
+10:55:39.165 | HTTP під час збою | ConnectionError: [Errno 61] Connection refused"))
+10:55:59.181 | запуск proxy | —
+10:56:00.375 | HTTP після запуску | 200 hits=319
+10:56:00.406 | SDK proxy | running/-
+10:56:25.435 | зупинка lab1-app-1 | —
+10:56:29.068 | SDK lab1-app-1 | exited (exit 0)
+10:56:29.068 | HTTP під час збою | 502
+10:56:49.097 | HTTP під час збою | 502
+10:57:09.120 | запуск lab1-app-1 | —
+10:57:10.299 | HTTP після запуску | 200 hits=338
+10:57:10.325 | SDK lab1-app-1 | running/starting
+10:57:35.366 | зупинка db | —
+10:57:38.553 | SDK db | exited (exit 0)
+10:57:38.553 | HTTP під час збою | 503
+10:57:58.565 | HTTP під час збою | 503
+10:58:18.578 | запуск db | —
+10:58:19.734 | HTTP після запуску | 200 hits=357
+10:58:19.754 | SDK db | running/starting

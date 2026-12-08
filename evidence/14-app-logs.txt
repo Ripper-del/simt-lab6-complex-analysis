@@ -1,0 +1,13 @@
+$ docker logs proxy (вікно збою застосунку)
+2026-12-08T10:56:49.113110209Z 2026/12/08 10:56:49 [error] 22#22: *64 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:56:51.005848960Z 2026/12/08 10:56:51 [error] 22#22: *65 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:56:51.862675293Z 2026/12/08 10:56:51 [error] 22#22: *66 app could not be resolved (3: Host not found), client: 172.28.1.4, server: , request: "GET / HTTP/1.1", host: "proxy"
+2026-12-08T10:56:53.097186711Z 2026/12/08 10:56:53 [error] 21#21: *68 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:56:55.188012295Z 2026/12/08 10:56:55 [error] 21#21: *69 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:56:57.271950254Z 2026/12/08 10:56:57 [error] 21#21: *70 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:56:59.359633672Z 2026/12/08 10:56:59 [error] 21#21: *71 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:57:01.464127173Z 2026/12/08 10:57:01 [error] 21#21: *72 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:57:01.896385465Z 2026/12/08 10:57:01 [error] 21#21: *73 app could not be resolved (3: Host not found), client: 172.28.1.4, server: , request: "GET / HTTP/1.1", host: "proxy"
+2026-12-08T10:57:03.547486424Z 2026/12/08 10:57:03 [error] 21#21: *75 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:57:05.654119425Z 2026/12/08 10:57:05 [error] 21#21: *76 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"
+2026-12-08T10:57:07.742245843Z 2026/12/08 10:57:07 [error] 21#21: *77 app could not be resolved (3: Host not found), client: 192.168.65.1, server: , request: "GET / HTTP/1.1", host: "127.0.0.1:8080"

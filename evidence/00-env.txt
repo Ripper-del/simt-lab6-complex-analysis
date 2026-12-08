@@ -1,0 +1,8 @@
+$ версії ОС, Docker, Compose, Docker SDK, Zabbix, tshark
+ProductName:		macOS ProductVersion:		27.2.1
+Compose-проєкт: lab1 running(3)
+Docker Engine 28.5.2
+Docker Compose version v2.40.3-desktop.1
+Docker SDK for Python 7.2.0
+Zabbix zabbix_server (Zabbix) 7.0.10
+TShark (Wireshark) 4.6.6 (Git commit 3a22c3ef473d).
